@@ -40,6 +40,16 @@ Windows may show a blue "Windows protected your PC" box the first time: click **
 - Send the PDF to someone by email (straight through your own mail server, attached), or a note by text message, WhatsApp, Messenger or Teams
 - Keeps itself up to date automatically (checks at start and every 6 hours; you choose when to install)
 
+## PDF Scout for Android
+
+New: PDF Scout for Android phones and tablets (Android 8 and newer), version 1.0.0. It reads PDFs and has Quick Read: swipe through a folder's PDFs and move, rename or delete each one as you go.
+
+**[Download PDFScout-Android.apk](https://raw.githubusercontent.com/Dialsoft/pdfscout-releases/main/PDFScout-Android.apk)** (about 72 KB). Open the link on your phone, tap the downloaded file, and allow the install when Android asks. The app keeps itself up to date after that.
+
+- [Android user guide](GUIDE-Android.md)
+- [What's new in the Android version](CHANGELOG-Android.md)
+- SHA-256 of the APK: see `PDFScout-Android.apk.sha256`
+
 ## What's new in 1.8.5
 
 - Fixed: clicking a round arrow in Quick Read about twice a second skipped some clicks. Windows reports two clicks close together as a "double-click", and the second click was being lost. Every click on the arrows now counts. The same goes for the Rotate buttons.
