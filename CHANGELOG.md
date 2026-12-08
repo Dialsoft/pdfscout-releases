@@ -1,3 +1,11 @@
+## 1.9.0 (2026-12-07)
+- New: a second look, "Modern", for people coming from Adobe Acrobat. It is laid out the way Acrobat is, without the clutter: a slim bar on top with a Menu button and the PDF's name, an "All tools" list down the left side, a small quick toolbar over the page (find, rotate, 100%, Quick Read), and the page number and zoom buttons at the right edge.
+- The Ribbon look is still there and is still what you get unless you change it. Switch in Settings > Look. In the Modern look: Menu > Look, or the Settings button on the top bar. The switch happens at once, with no restart, and PDF Scout remembers it.
+- Both looks do exactly the same things. The Menu button lists every command under File, View, Pages and Help.
+- In the Modern look, Menu > View shows or hides the All tools list, the quick toolbar and the strip at the right edge. Each choice is remembered.
+- Keys Acrobat users know now work in both looks: Ctrl+Shift+N goes to a page and Ctrl+H starts Quick Read. Ctrl+0 (fit page), Ctrl+1 (actual size) and Ctrl+2 (fit width) already worked.
+- Every button in the Modern look has the same detailed tooltip as its ribbon button.
+
 ## 1.8.5 (2026-11-22)
 - Fixed: clicking a round arrow in Quick Read about twice a second skipped some clicks. Windows reports two clicks close together as a "double-click", and the second click was being lost. Every click on the arrows now counts. The same goes for the Rotate buttons.
 - A double-click on Move, Rename, Delete or Print still counts only once, on purpose, so two files can never be moved or deleted by accident.
