@@ -5,7 +5,7 @@ By Dialsoft LLC.
 
 ## Download
 
-PDF Scout 1.9.0 comes two ways. Both are the same program.
+PDF Scout 1.9.1 comes two ways. Both are the same program.
 
 - **[PDFScout-Setup.exe](https://github.com/Dialsoft/pdfscout-releases/raw/main/PDFScout-Setup.exe)** — the installer (7.1 MB). Adds PDF Scout to the Start menu and to Windows "Installed apps", with an uninstaller. It asks whether to install for **just you** (no administrator needed) or for **everyone who uses the PC** (asks for an administrator).
 - **[PDFScout.exe](https://github.com/Dialsoft/pdfscout-releases/raw/main/PDFScout.exe)** — the portable copy (4.7 MB). Nothing to install: put it somewhere like your Desktop, Downloads or `C:\Tools` (not Program Files, so it can keep itself up to date) and double-click it.
@@ -50,21 +50,21 @@ New: PDF Scout for Android phones and tablets (Android 8 and newer), version 1.0
 - [What's new in the Android version](CHANGELOG-Android.md)
 - SHA-256 of the APK: see `PDFScout-Android.apk.sha256`
 
-## What's new in 1.9.0
+## What's new in 1.9.1
 
-- New: a second look, "Modern", for people coming from Adobe Acrobat. It is laid out the way Acrobat is, without the clutter: a slim bar on top with a Menu button and the PDF's name, an "All tools" list down the left side, a small quick toolbar over the page (find, rotate, 100%, Quick Read), and the page number and zoom buttons at the right edge.
-- The Ribbon look is still there and is still what you get unless you change it. Switch in Settings > Look. In the Modern look: Menu > Look, or the Settings button on the top bar. The switch happens at once, with no restart, and PDF Scout remembers it.
-- Both looks do exactly the same things. The Menu button lists every command under File, View, Pages and Help.
-- In the Modern look, Menu > View shows or hides the All tools list, the quick toolbar and the strip at the right edge. Each choice is remembered.
-- Keys Acrobat users know now work in both looks: Ctrl+Shift+N goes to a page and Ctrl+H starts Quick Read. Ctrl+0 (fit page), Ctrl+1 (actual size) and Ctrl+2 (fit width) already worked.
-- Every button in the Modern look has the same detailed tooltip as its ribbon button.
+- New: Reduce File Size. Makes a smaller copy of a PDF for when a website or an email says the attachment is too big. It is on the Organize tab (Reduce Size); in the Modern look it is in Menu > File and in the All tools list.
+- Pick how far to go: Light, Medium, Strong or Smallest. Or type the limit you were given ("Fit under 10 MB") and PDF Scout uses the gentlest setting that gets the file under it.
+- It shrinks the pictures in the PDF (scanned pages, photos), which is where almost all the size is. Text stays sharp and can still be searched and copied. Bookmarks, links and form fields are kept.
+- It always saves a new file and shows the size before and after. Your original PDF is never changed, so you can try again with a lighter setting if the pictures came out too soft.
+- A PDF that is mostly text can't shrink much. PDF Scout says so instead of saving a copy that is no smaller.
+- The status bar shows the page being worked on, and Esc cancels.
 
 See [CHANGELOG.md](CHANGELOG.md) for every version.
 
 **Checksums (SHA-256):**
 
-- PDFScout-Setup.exe: `89c2da5c461cd8d5b188619f77ad65e4f0e0bd78104897eff6b005f9ac0ae14b`
-- PDFScout.exe: `6dd3be53736cd83fc215769de5cbab29a2e597fee604fcb259834fb19463df99`
+- PDFScout-Setup.exe: `72e91952e443a0fdc7194e12fa264a9b373c58142f73aa5e7700cec50e244eba`
+- PDFScout.exe: `ee23a1f1ebc0f8338ff1133c58bab52076ba7205275332ba5f02f2898079921d`
 
 ## Open-source notice
 
